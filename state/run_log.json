@@ -1,545 +1,6 @@
 {
   "runs": [
     {
-      "run_ts": "2026-10-03T12:48:03.749432+00:00",
-      "total_sent": 66,
-      "by_scenario": {
-        "almost_there": 10,
-        "come_back": 50,
-        "loyal": 6
-      },
-      "notifications": [
-        {
-          "ts": "2026-10-03T10:48:11.111266+00:00",
-          "scenario": "almost_there",
-          "card_id": "cD7J12nRByAh0W",
-          "name": "MARK ROBINSON",
-          "stamps": 9,
-          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing! \ud83c\udfaf"
-        },
-        {
-          "ts": "2026-10-03T10:48:11.750517+00:00",
-          "scenario": "almost_there",
-          "card_id": "qSUep7sohSO6OJ",
-          "name": "Rob Alexander",
-          "stamps": 9,
-          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing! \ud83c\udfaf"
-        },
-        {
-          "ts": "2026-10-03T10:48:13.350798+00:00",
-          "scenario": "almost_there",
-          "card_id": "NCUpOMSZyYJN54",
-          "name": "Victor Lange",
-          "stamps": 10,
-          "message": "Just 2 stamps away from your free coffee! \u2615 Keep brewing, you're almost there! \u2728"
-        },
-        {
-          "ts": "2026-10-03T10:48:13.911323+00:00",
-          "scenario": "almost_there",
-          "card_id": "FUbgP69XjxQ5wT",
-          "name": "Jackie Standish-White",
-          "stamps": 10,
-          "message": "Just 2 stamps away from your free coffee! \u2615 Keep brewing, you're almost there! \u2728"
-        },
-        {
-          "ts": "2026-10-03T10:48:14.409653+00:00",
-          "scenario": "almost_there",
-          "card_id": "i1k8HtMzYsrVu6",
-          "name": "Tanya Waksman",
-          "stamps": 10,
-          "message": "Just 2 stamps away from your free coffee! \u2615 Keep brewing, you're almost there! \u2728"
-        },
-        {
-          "ts": "2026-10-03T10:48:15.193957+00:00",
-          "scenario": "almost_there",
-          "card_id": "GvZGb0pXeR88DX",
-          "name": "Kim Sing",
-          "stamps": 10,
-          "message": "Just 2 stamps away from your free coffee! \u2615 Keep brewing, you're almost there! \u2728"
-        },
-        {
-          "ts": "2026-10-03T10:48:15.602025+00:00",
-          "scenario": "almost_there",
-          "card_id": "P4uhgBEId8HekJ",
-          "name": "Raphi Druion",
-          "stamps": 10,
-          "message": "Just 2 stamps away from your free coffee! \u2615 Keep brewing, you're almost there! \u2728"
-        },
-        {
-          "ts": "2026-10-03T10:48:16.262256+00:00",
-          "scenario": "almost_there",
-          "card_id": "DBA1rRv7UtprQI",
-          "name": "Elzhet Robbertse",
-          "stamps": 10,
-          "message": "Just 2 stamps away from your free coffee! \u2615 Keep brewing, you're almost there! \u2728"
-        },
-        {
-          "ts": "2026-10-03T10:48:16.794358+00:00",
-          "scenario": "almost_there",
-          "card_id": "N4ykygtcTbeiCD",
-          "name": "Tanya",
-          "stamps": 10,
-          "message": "Just 2 stamps away from your free coffee! \u2615 Keep brewing, you're almost there! \u2728"
-        },
-        {
-          "ts": "2026-10-03T10:48:18.151531+00:00",
-          "scenario": "almost_there",
-          "card_id": "5tYHoh3fEzGeuY",
-          "name": "Roz",
-          "stamps": 11,
-          "message": "You're 1 stamp away from your free coffee! \u2615 One more visit and it's yours! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:19.590756+00:00",
-          "scenario": "come_back",
-          "card_id": "VvT1ThHVls1faM",
-          "name": "Luka Spies",
-          "stamps": 3,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:19.959511+00:00",
-          "scenario": "come_back",
-          "card_id": "x1W8tgeoTE0WtD",
-          "name": "Bronwyn Price",
-          "stamps": 4,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:20.472239+00:00",
-          "scenario": "come_back",
-          "card_id": "ANlFStn5PovAJJ",
-          "name": "Dani",
-          "stamps": 3,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:20.813638+00:00",
-          "scenario": "come_back",
-          "card_id": "NLFf9W6vy2WkdM",
-          "name": "Bruce Namhing",
-          "stamps": 4,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:21.179943+00:00",
-          "scenario": "come_back",
-          "card_id": "73YVoT6rRdVJw0",
-          "name": "Bram Meyerson",
-          "stamps": 1,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:21.750787+00:00",
-          "scenario": "come_back",
-          "card_id": "xymsVh2WuY3OAk",
-          "name": "Kgomotso  Ditira",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:22.314523+00:00",
-          "scenario": "come_back",
-          "card_id": "fToVatQ9vtakhR",
-          "name": "Rebecca Duffy",
-          "stamps": 7,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:23.036869+00:00",
-          "scenario": "come_back",
-          "card_id": "sXNDSwJU0apMcV",
-          "name": "Alexa Peters",
-          "stamps": 3,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:23.409081+00:00",
-          "scenario": "come_back",
-          "card_id": "bXGA3QbqpfoIQb",
-          "name": "Ashnee Dorasamy",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:24.081190+00:00",
-          "scenario": "come_back",
-          "card_id": "O35rONA6X0xCwf",
-          "name": "Gabriella",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:24.550654+00:00",
-          "scenario": "come_back",
-          "card_id": "Lr6VfXJZ5w5w5V",
-          "name": "Vanessa Dunn",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:25.000650+00:00",
-          "scenario": "come_back",
-          "card_id": "4Wdyi6UCiOxU0p",
-          "name": "Mabedi",
-          "stamps": 8,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:25.378075+00:00",
-          "scenario": "come_back",
-          "card_id": "wHWtwiGIQen20S",
-          "name": "Kelly Woker",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:25.993022+00:00",
-          "scenario": "come_back",
-          "card_id": "NvhVs8F8irwID7",
-          "name": "Paula Bongiovanni",
-          "stamps": 2,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:26.552004+00:00",
-          "scenario": "come_back",
-          "card_id": "KR1qNuNnSpY0LP",
-          "name": "Lee-In Chen",
-          "stamps": 1,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:26.910684+00:00",
-          "scenario": "come_back",
-          "card_id": "gGaZWf4sQiObJA",
-          "name": "Nuvi Pillay",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:27.510738+00:00",
-          "scenario": "come_back",
-          "card_id": "HPst1hfak7NYAP",
-          "name": "Robin Hall",
-          "stamps": 5,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:27.845509+00:00",
-          "scenario": "come_back",
-          "card_id": "vkRU7mZaHTHuSP",
-          "name": "Mark Mofsowitz",
-          "stamps": 1,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:29.159178+00:00",
-          "scenario": "come_back",
-          "card_id": "w1Fl5UlQ4fRC4x",
-          "name": "katrien van den berg",
-          "stamps": 1,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:29.751038+00:00",
-          "scenario": "come_back",
-          "card_id": "WdGij2GW0eAKch",
-          "name": "Lily",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:30.239661+00:00",
-          "scenario": "come_back",
-          "card_id": "uRelYgHg1LyIJb",
-          "name": "Jonathan van Vuren",
-          "stamps": 6,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:30.607847+00:00",
-          "scenario": "come_back",
-          "card_id": "eesGoQX4Sn6R1R",
-          "name": "Taryn Smith",
-          "stamps": 6,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:31.040283+00:00",
-          "scenario": "come_back",
-          "card_id": "vD6GBZLd6bjxQf",
-          "name": "Lindi Hawke",
-          "stamps": 7,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:31.395536+00:00",
-          "scenario": "come_back",
-          "card_id": "wouL7VdLVkRh28",
-          "name": "Shivani",
-          "stamps": 1,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:31.991917+00:00",
-          "scenario": "come_back",
-          "card_id": "MKuBALQxUhNN0J",
-          "name": "Ethan",
-          "stamps": 2,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:32.353634+00:00",
-          "scenario": "come_back",
-          "card_id": "chFgRchDF7h87m",
-          "name": "Jeffrey Froom",
-          "stamps": 2,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:32.933967+00:00",
-          "scenario": "come_back",
-          "card_id": "JxtpcB0AQFipI9",
-          "name": "Richard Fraser",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:33.365735+00:00",
-          "scenario": "come_back",
-          "card_id": "2tw0oVbTixiX86",
-          "name": "Ross Beukes",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:34.473985+00:00",
-          "scenario": "come_back",
-          "card_id": "rgfINO33PwtzcO",
-          "name": "CECILIA",
-          "stamps": 5,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:34.815251+00:00",
-          "scenario": "come_back",
-          "card_id": "h2zefUPqlm8bui",
-          "name": "Tarik",
-          "stamps": 8,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:35.152200+00:00",
-          "scenario": "come_back",
-          "card_id": "ab0ZAgKwUkWnGQ",
-          "name": "Dunne",
-          "stamps": 2,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:35.750961+00:00",
-          "scenario": "come_back",
-          "card_id": "wmfIG0RezN4xxH",
-          "name": "Shane",
-          "stamps": 7,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:36.231353+00:00",
-          "scenario": "come_back",
-          "card_id": "ayYSDT8X7l7ouj",
-          "name": "Chereen",
-          "stamps": 1,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:36.791361+00:00",
-          "scenario": "come_back",
-          "card_id": "HdMMOaLH6g6875",
-          "name": "Abigail van der Hoven",
-          "stamps": 8,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:37.148179+00:00",
-          "scenario": "come_back",
-          "card_id": "VwCdCVPPZT8NcC",
-          "name": "Tamir Sacks",
-          "stamps": 5,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:37.528777+00:00",
-          "scenario": "come_back",
-          "card_id": "jqT91RyqRelcwO",
-          "name": "Mike",
-          "stamps": 3,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:38.268515+00:00",
-          "scenario": "come_back",
-          "card_id": "Tf1YD16EyPy540",
-          "name": "Zeyn Osman",
-          "stamps": 5,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:38.696852+00:00",
-          "scenario": "come_back",
-          "card_id": "C2jswIJyuWWsJx",
-          "name": "Robi",
-          "stamps": 5,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:39.285396+00:00",
-          "scenario": "come_back",
-          "card_id": "YSsZCufOw1V7Ee",
-          "name": "Alon Katz",
-          "stamps": 8,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:39.647038+00:00",
-          "scenario": "come_back",
-          "card_id": "j15FLKbvUiJySq",
-          "name": "Kim",
-          "stamps": 1,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:40.005081+00:00",
-          "scenario": "come_back",
-          "card_id": "zZAyHyJAT4HP2Q",
-          "name": "Gavin",
-          "stamps": 5,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:40.399787+00:00",
-          "scenario": "come_back",
-          "card_id": "MNnVxYnQxZkoFA",
-          "name": "Casey Fawcett",
-          "stamps": 8,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:40.740636+00:00",
-          "scenario": "come_back",
-          "card_id": "Qsswsrbx92wmsn",
-          "name": "Tami Ephron",
-          "stamps": 2,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:41.270958+00:00",
-          "scenario": "come_back",
-          "card_id": "pL3KbCHu6RJ5gp",
-          "name": "Jessica Summerscales",
-          "stamps": 4,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:41.617911+00:00",
-          "scenario": "come_back",
-          "card_id": "gZMpP65LGAFwoW",
-          "name": "Gila Orkin",
-          "stamps": 8,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:41.949541+00:00",
-          "scenario": "come_back",
-          "card_id": "xO74O5zq4UzHAG",
-          "name": "Anastasia Catsicas",
-          "stamps": 7,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:42.287956+00:00",
-          "scenario": "come_back",
-          "card_id": "3xP7liM8B9fgc9",
-          "name": "Zarush Jackpersad",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:42.951903+00:00",
-          "scenario": "come_back",
-          "card_id": "rvxbIW1Kp2LaYW",
-          "name": "Lisa Swaine",
-          "stamps": 7,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:43.511103+00:00",
-          "scenario": "come_back",
-          "card_id": "2yFxf6OXnpYec8",
-          "name": "Sara",
-          "stamps": 7,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:44.071030+00:00",
-          "scenario": "come_back",
-          "card_id": "OmKMS20iWbjoeU",
-          "name": "Zaakir Bhikha",
-          "stamps": 12,
-          "message": "Your stamps are waiting! \u2615 Stop by soon and grab that free coffee \u2013 you're almost there! \ud83c\udf89"
-        },
-        {
-          "ts": "2026-10-03T10:48:45.511125+00:00",
-          "scenario": "loyal",
-          "card_id": "tMzP67axaaafRU",
-          "name": "Ben",
-          "stamps": 27,
-          "message": "You're a coffee legend! \ud83c\udf89 Enjoy your free drinks\u2014you've earned every sip. Thanks for keepi"
-        },
-        {
-          "ts": "2026-10-03T10:48:46.262642+00:00",
-          "scenario": "loyal",
-          "card_id": "PY3YxT0GW4QoX9",
-          "name": "Dyllan Roach",
-          "stamps": 339,
-          "message": "You're a coffee legend! \ud83c\udf89 Enjoy your free drinks\u2014you've earned every sip. Thanks for keepi"
-        },
-        {
-          "ts": "2026-10-03T10:48:46.640745+00:00",
-          "scenario": "loyal",
-          "card_id": "HUVl1uLhhYLVHC",
-          "name": "Mark Morreira",
-          "stamps": 128,
-          "message": "You're a coffee legend! \ud83c\udf89 Enjoy your free drinks\u2014you've earned every sip. Thanks for keepi"
-        },
-        {
-          "ts": "2026-10-03T10:48:47.189728+00:00",
-          "scenario": "loyal",
-          "card_id": "mh1dkD5Za5RaDm",
-          "name": "Roberto Gorgulho",
-          "stamps": 60,
-          "message": "You're a coffee legend! \ud83c\udf89 Enjoy your free drinks\u2014you've earned every sip. Thanks for keepi"
-        },
-        {
-          "ts": "2026-10-03T10:48:47.533131+00:00",
-          "scenario": "loyal",
-          "card_id": "2SLsyDBaRe6SJd",
-          "name": "Anthea Pokroy",
-          "stamps": 84,
-          "message": "You're a coffee legend! \ud83c\udf89 Enjoy your free drinks\u2014you've earned every sip. Thanks for keepi"
-        },
-        {
-          "ts": "2026-10-03T10:48:47.990353+00:00",
-          "scenario": "loyal",
-          "card_id": "Em9bUzF4nT5hbD",
-          "name": "Darrin Thomas",
-          "stamps": 216,
-          "message": "You're a coffee legend! \ud83c\udf89 Enjoy your free drinks\u2014you've earned every sip. Thanks for keepi"
-        }
-      ]
-    },
-    {
       "run_ts": "2026-10-04T13:30:13.310594+00:00",
       "total_sent": 62,
       "by_scenario": {
@@ -62104,6 +61565,681 @@
           "name": "Jonathan Waksman",
           "stamps": 351,
           "message": "You're a coffee legend! \ud83c\udf89 Claim your free drinks\u2014you've earned every sip. We're so gratefu"
+        }
+      ]
+    },
+    {
+      "run_ts": "2027-01-01T16:09:36.809231+00:00",
+      "total_sent": 83,
+      "by_scenario": {
+        "almost_there": 19,
+        "come_back": 50,
+        "loyal": 14
+      },
+      "notifications": [
+        {
+          "ts": "2027-01-01T14:09:41.635913+00:00",
+          "scenario": "almost_there",
+          "card_id": "8XLasHLdFyU4KT",
+          "name": "Megan Bryer",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:41.938177+00:00",
+          "scenario": "almost_there",
+          "card_id": "ghWMXvuDP8f223",
+          "name": "Amira Bloch",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:42.226491+00:00",
+          "scenario": "almost_there",
+          "card_id": "r3kaB7dcQorRYH",
+          "name": "Mia van der Nest",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:42.949701+00:00",
+          "scenario": "almost_there",
+          "card_id": "7VDlzAAP9ORpYH",
+          "name": "Carli Hugo",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:43.567180+00:00",
+          "scenario": "almost_there",
+          "card_id": "1hH88ZEvFPoL3o",
+          "name": "Simon",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:43.885153+00:00",
+          "scenario": "almost_there",
+          "card_id": "v1zgIPqdPdtGro",
+          "name": "Kelby Crane",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:44.381256+00:00",
+          "scenario": "almost_there",
+          "card_id": "vAWXt4jqDHq8j2",
+          "name": "Rita",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:44.688915+00:00",
+          "scenario": "almost_there",
+          "card_id": "JcAUPzJOapOlSy",
+          "name": "Benji",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:45.030363+00:00",
+          "scenario": "almost_there",
+          "card_id": "kUs7UgrUGVuAlK",
+          "name": "Megan",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:45.304124+00:00",
+          "scenario": "almost_there",
+          "card_id": "v5vjRgODspoT41",
+          "name": "Sello",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:45.661577+00:00",
+          "scenario": "almost_there",
+          "card_id": "rz6heaknrOVR0N",
+          "name": "Francois Lion-Cachet",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:45.968420+00:00",
+          "scenario": "almost_there",
+          "card_id": "wVwCTjEEzV9Hwd",
+          "name": "Justin",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:46.282814+00:00",
+          "scenario": "almost_there",
+          "card_id": "EVVqfoz3f2rnIm",
+          "name": "Bev Cohen",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:46.679634+00:00",
+          "scenario": "almost_there",
+          "card_id": "GgzKgrsDJzUs8T",
+          "name": "Ruan Du Toit",
+          "stamps": 9,
+          "message": "You're 3 stamps away from a free coffee! \u2615 Keep brewing and claim your reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:47.584354+00:00",
+          "scenario": "almost_there",
+          "card_id": "PY3YxT0GW4QoX9",
+          "name": "Dyllan Roach",
+          "stamps": 10,
+          "message": "You're 2 stamps away from a free coffee! \u2615 Keep brewing toward that reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:47.922956+00:00",
+          "scenario": "almost_there",
+          "card_id": "DWRpihmGjTq6Jv",
+          "name": "Cassandra Twala",
+          "stamps": 10,
+          "message": "You're 2 stamps away from a free coffee! \u2615 Keep brewing toward that reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:48.225161+00:00",
+          "scenario": "almost_there",
+          "card_id": "3o4AQMIQKlqw8q",
+          "name": "Tracy Ackermann",
+          "stamps": 10,
+          "message": "You're 2 stamps away from a free coffee! \u2615 Keep brewing toward that reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:48.543654+00:00",
+          "scenario": "almost_there",
+          "card_id": "jV1ad7Rh6vvPFv",
+          "name": "Simone Watson",
+          "stamps": 10,
+          "message": "You're 2 stamps away from a free coffee! \u2615 Keep brewing toward that reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:48.856917+00:00",
+          "scenario": "almost_there",
+          "card_id": "th74VFoxR4tg5a",
+          "name": "Heather green",
+          "stamps": 10,
+          "message": "You're 2 stamps away from a free coffee! \u2615 Keep brewing toward that reward! \ud83c\udf89"
+        },
+        {
+          "ts": "2027-01-01T14:09:50.103300+00:00",
+          "scenario": "come_back",
+          "card_id": "DEmnHj28NyRhig",
+          "name": "Sue",
+          "stamps": 3,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:50.419856+00:00",
+          "scenario": "come_back",
+          "card_id": "wxV9jasrMYBith",
+          "name": "Chad",
+          "stamps": 1,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:50.772564+00:00",
+          "scenario": "come_back",
+          "card_id": "A0yhdi2TxTzLZP",
+          "name": "Andrea Chetty",
+          "stamps": 1,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:51.278620+00:00",
+          "scenario": "come_back",
+          "card_id": "5JSunLaE5HlXlr",
+          "name": "Jessica",
+          "stamps": 7,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:51.613259+00:00",
+          "scenario": "come_back",
+          "card_id": "WYl9ujM2a0EdwM",
+          "name": "Stephen",
+          "stamps": 6,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:51.918318+00:00",
+          "scenario": "come_back",
+          "card_id": "UctmASvZNk7k4P",
+          "name": "Lily Robinson",
+          "stamps": 5,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:52.233419+00:00",
+          "scenario": "come_back",
+          "card_id": "wXT6iqkBbr1FeD",
+          "name": "Abby Kruger",
+          "stamps": 8,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:52.558780+00:00",
+          "scenario": "come_back",
+          "card_id": "gX9Bq3VFWeKIMg",
+          "name": "Michael Slattery",
+          "stamps": 8,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:52.909759+00:00",
+          "scenario": "come_back",
+          "card_id": "x1W8tgeoTE0WtD",
+          "name": "Bronwyn Price",
+          "stamps": 7,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:53.228867+00:00",
+          "scenario": "come_back",
+          "card_id": "dbcPYXa1FdCzt8",
+          "name": "Kathryn Henning",
+          "stamps": 1,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:53.593860+00:00",
+          "scenario": "come_back",
+          "card_id": "dTtYxxWREndBIe",
+          "name": "Shani",
+          "stamps": 4,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:54.022012+00:00",
+          "scenario": "come_back",
+          "card_id": "52Rpw0DhCivw0x",
+          "name": "Tessa Ovadia",
+          "stamps": 3,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:54.342892+00:00",
+          "scenario": "come_back",
+          "card_id": "38SHgKYV6xIGRp",
+          "name": "Derryn",
+          "stamps": 3,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:54.676071+00:00",
+          "scenario": "come_back",
+          "card_id": "4v86UmgsYAIqjI",
+          "name": "Emma Robertson",
+          "stamps": 7,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:55.123142+00:00",
+          "scenario": "come_back",
+          "card_id": "jDSOLEmKOQWBrQ",
+          "name": "Albe",
+          "stamps": 12,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:55.407963+00:00",
+          "scenario": "come_back",
+          "card_id": "7fz0Fe03Iy9OL8",
+          "name": "Tefo Mosienyane",
+          "stamps": 12,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:55.765498+00:00",
+          "scenario": "come_back",
+          "card_id": "WZwzcdw6xrxZOG",
+          "name": "Shayna Salomon",
+          "stamps": 12,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:56.075559+00:00",
+          "scenario": "come_back",
+          "card_id": "0tYEXOFGT1eZme",
+          "name": "Jhana Weltman",
+          "stamps": 12,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:56.393858+00:00",
+          "scenario": "come_back",
+          "card_id": "s8WOmtTjtlTpQM",
+          "name": "Alex",
+          "stamps": 4,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:56.734171+00:00",
+          "scenario": "come_back",
+          "card_id": "N6PtGu9AWEBHv9",
+          "name": "Joubert",
+          "stamps": 2,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:57.051876+00:00",
+          "scenario": "come_back",
+          "card_id": "6E9pLLV6CmHdcg",
+          "name": "Adrienne B",
+          "stamps": 8,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:57.387725+00:00",
+          "scenario": "come_back",
+          "card_id": "Y9wJFa3HVM2gZ9",
+          "name": "Skye Sutton",
+          "stamps": 7,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:57.757551+00:00",
+          "scenario": "come_back",
+          "card_id": "J8Tn76HTRU6wAY",
+          "name": "Jodi Aronson",
+          "stamps": 2,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:58.114238+00:00",
+          "scenario": "come_back",
+          "card_id": "nzCgqkCHBUXIO0",
+          "name": "Paula Duxbury",
+          "stamps": 4,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:58.439753+00:00",
+          "scenario": "come_back",
+          "card_id": "M9Cdutm2AvPU63",
+          "name": "Julia Tucker",
+          "stamps": 6,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:58.749507+00:00",
+          "scenario": "come_back",
+          "card_id": "yRMNYC2XwAXoQW",
+          "name": "Regan Boden",
+          "stamps": 2,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:59.039572+00:00",
+          "scenario": "come_back",
+          "card_id": "o063ejweZP8LR1",
+          "name": "Megan Swallow",
+          "stamps": 8,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:09:59.359303+00:00",
+          "scenario": "come_back",
+          "card_id": "MhlVRuXrdRgCuH",
+          "name": "Tal",
+          "stamps": 1,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:00.136353+00:00",
+          "scenario": "come_back",
+          "card_id": "dHk2udnEbMPgQx",
+          "name": "Sinem",
+          "stamps": 7,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:00.627354+00:00",
+          "scenario": "come_back",
+          "card_id": "eesGoQX4Sn6R1R",
+          "name": "Taryn Smith",
+          "stamps": 8,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:00.924518+00:00",
+          "scenario": "come_back",
+          "card_id": "Caopt6rMEZiRwE",
+          "name": "Chris Morrow",
+          "stamps": 5,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:01.421108+00:00",
+          "scenario": "come_back",
+          "card_id": "8GZg5rMjiM1Jwm",
+          "name": "Craig Aarons",
+          "stamps": 12,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:01.998270+00:00",
+          "scenario": "come_back",
+          "card_id": "kAsamPxRZGFoq5",
+          "name": "Sarah",
+          "stamps": 12,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:02.453719+00:00",
+          "scenario": "come_back",
+          "card_id": "UbSYsJDurpyEqe",
+          "name": "Tali berzack",
+          "stamps": 5,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:02.788245+00:00",
+          "scenario": "come_back",
+          "card_id": "21j2XXJXiLeXH7",
+          "name": "Nicholas Church",
+          "stamps": 2,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:03.245188+00:00",
+          "scenario": "come_back",
+          "card_id": "WkdB2as3P4xqns",
+          "name": "Inga",
+          "stamps": 1,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:03.768301+00:00",
+          "scenario": "come_back",
+          "card_id": "OxQfrkX7LAmyVX",
+          "name": "Warren Flood",
+          "stamps": 4,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:04.131567+00:00",
+          "scenario": "come_back",
+          "card_id": "ZyQueSmGdp8PPY",
+          "name": "Meg Duffy",
+          "stamps": 5,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:04.563581+00:00",
+          "scenario": "come_back",
+          "card_id": "zREzdY5zXrhxOG",
+          "name": "Tom Montgomery",
+          "stamps": 4,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:05.072824+00:00",
+          "scenario": "come_back",
+          "card_id": "JxtpcB0AQFipI9",
+          "name": "Richard Fraser",
+          "stamps": 5,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:05.376205+00:00",
+          "scenario": "come_back",
+          "card_id": "d3DWAgv4gxWy8o",
+          "name": "Ariella Klitzner",
+          "stamps": 5,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:05.853027+00:00",
+          "scenario": "come_back",
+          "card_id": "HdMMOaLH6g6875",
+          "name": "Abigail van der Hoven",
+          "stamps": 8,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:06.150056+00:00",
+          "scenario": "come_back",
+          "card_id": "VwCdCVPPZT8NcC",
+          "name": "Tamir Sacks",
+          "stamps": 5,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:06.526024+00:00",
+          "scenario": "come_back",
+          "card_id": "iz18HUtiw0d1Sm",
+          "name": "Dom",
+          "stamps": 12,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:06.834273+00:00",
+          "scenario": "come_back",
+          "card_id": "JaahDorm1KLPtV",
+          "name": "Lindsay Cilliers",
+          "stamps": 7,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:07.154772+00:00",
+          "scenario": "come_back",
+          "card_id": "jqT91RyqRelcwO",
+          "name": "Mike",
+          "stamps": 6,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:07.451770+00:00",
+          "scenario": "come_back",
+          "card_id": "YSsZCufOw1V7Ee",
+          "name": "Alon Katz",
+          "stamps": 8,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:07.765085+00:00",
+          "scenario": "come_back",
+          "card_id": "vTQBnMwSMFDRTU",
+          "name": "Mikateko Ngobeni",
+          "stamps": 12,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:08.093793+00:00",
+          "scenario": "come_back",
+          "card_id": "j15FLKbvUiJySq",
+          "name": "Kim",
+          "stamps": 1,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:08.444040+00:00",
+          "scenario": "come_back",
+          "card_id": "zZAyHyJAT4HP2Q",
+          "name": "Gavin",
+          "stamps": 5,
+          "message": "Your coffee loyalty is brewing! \u2615 Come claim your stamps & get closer to free coffee. We'v"
+        },
+        {
+          "ts": "2027-01-01T14:10:09.512817+00:00",
+          "scenario": "loyal",
+          "card_id": "Sx3mFexGG7swWV",
+          "name": "Beate Sullivan",
+          "stamps": 140,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:10.031729+00:00",
+          "scenario": "loyal",
+          "card_id": "cy7S31v0NMlSXm",
+          "name": "Janine viljoen",
+          "stamps": 36,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:10.321616+00:00",
+          "scenario": "loyal",
+          "card_id": "KSKjl8VpWWwzpm",
+          "name": "Saskia Lasch",
+          "stamps": 222,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:10.794618+00:00",
+          "scenario": "loyal",
+          "card_id": "Dl6QyXMA4fxf6y",
+          "name": "Aviv Weil",
+          "stamps": 205,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:11.100884+00:00",
+          "scenario": "loyal",
+          "card_id": "0K4W9w47zqcl06",
+          "name": "Gregory Shaw",
+          "stamps": 60,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:11.454340+00:00",
+          "scenario": "loyal",
+          "card_id": "gZMpP65LGAFwoW",
+          "name": "Gila Orkin",
+          "stamps": 92,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:11.734105+00:00",
+          "scenario": "loyal",
+          "card_id": "rvxbIW1Kp2LaYW",
+          "name": "Lisa Swaine",
+          "stamps": 271,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:12.030499+00:00",
+          "scenario": "loyal",
+          "card_id": "2yFxf6OXnpYec8",
+          "name": "Sara",
+          "stamps": 55,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:12.339455+00:00",
+          "scenario": "loyal",
+          "card_id": "VcK8AHWn5uoJB6",
+          "name": "Marissa Selipas",
+          "stamps": 52,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:12.653099+00:00",
+          "scenario": "loyal",
+          "card_id": "MbymCJ1idZlGU9",
+          "name": "Matt",
+          "stamps": 114,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:12.938340+00:00",
+          "scenario": "loyal",
+          "card_id": "8VJc9PnXFmgsvl",
+          "name": "Matthew Bray",
+          "stamps": 99,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:13.271282+00:00",
+          "scenario": "loyal",
+          "card_id": "O2wgFCojEdOsaY",
+          "name": "Talia Zulberg",
+          "stamps": 159,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:13.608827+00:00",
+          "scenario": "loyal",
+          "card_id": "uJMs4afiS35rsX",
+          "name": "Nicci Lefson Hutton",
+          "stamps": 85,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
+        },
+        {
+          "ts": "2027-01-01T14:10:14.007297+00:00",
+          "scenario": "loyal",
+          "card_id": "QXBU0aUNoGDiGf",
+          "name": "Julia Hurwitz",
+          "stamps": 232,
+          "message": "You're a coffee legend! \ud83c\udfc6 Claim your free drinks\u2014you've earned them all. Thanks for keepin"
         }
       ]
     }
